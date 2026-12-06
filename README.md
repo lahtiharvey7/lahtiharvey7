@@ -1,16 +1,19 @@
-## Hi there 👋
+## Harvey Lahti
 
-<!--
-**lahtiharvey7/lahtiharvey7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI automations and systems developer based in Minneapolis. I build autonomous agent infrastructure and workflow automation for small businesses that need operations handled without hiring a team for them.
 
-Here are some ideas to get you started:
+### What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**AI Operations Hub** — a unified orchestration platform for coordinating autonomous agents, tools, and workflows across cloud, local, and hybrid environments, with intelligent task routing and durable execution.
+
+**NightWatch Automations** — scheduled automation and monitoring workflows built to run unattended.
+
+**Workflow Delivery** — a repeatable process for turning a buyer request into a tested, production-ready automation.
+
+### Stack
+
+Python · Docker · n8n · MCP · agent orchestration · CRM and lifecycle automation
+
+### Contact
+
+Open to automation, systems, and growth work. Minneapolis, working remote.
