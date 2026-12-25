@@ -1,42 +1,37 @@
 ## Harvey Lahti
 
-**I build AI agents, automations and open-source tools people can actually trust: every task tracked, every result checked, and a person approving anything that sends, posts or spends.**
+I'm building AI agents and automations, plus the checks that make them safe to rely on. Here's what I'm working on.
 
-I start from the outcome someone needs, then pick the tech.
+### AI Operations Hub
 
-### Featured work
+A control plane for my own AI agents (Claude, ChatGPT/Codex, Gemini and Hermes), where a result only counts after it has been independently checked.
 
-The n8n checker and GitHub Radar are open source, and the NightWatch demo is open to everyone. The other code is private for now; email me for a walkthrough.
+- **Working now:** jobs that verify work and diagnose failures run start to finish on their own, each in an isolated copy of the code.
+- **Built in:** anything that sends, posts or spends needs a recorded approval for that exact run.
+- **Next:** handing it open-ended tasks. That's switched off until it proves reliable.
 
-**NightWatch** · **[live demo](https://nightwatch-live.vercel.app)**: a working prototype of after-hours request capture for HVAC contractors, so the 9:40pm "furnace is out" lead doesn't go to the next company on the list.
-- A public intake form triages each request (gas or CO → P1, 5 minutes; no heat → P2, 10 minutes), merges duplicates, and pushes an alert to the on-call phone.
-- A Postgres job runs every minute and escalates anything unclaimed to a backup with a second alert. It runs with nobody watching.
-- Every step is a timestamped event, so response time, claims inside the window and booked revenue are measured on a live board.
-- Supabase (PL/pgSQL, row-level security, pg_cron, pg_net, Auth) and a static front end on Vercel. Submit a test request and watch it move.
+Runs on my Mac. Built with Temporal, PostgreSQL, Kong, FastAPI and React.
 
-**AI Operations Hub**: the control plane I built for my own AI agents (Claude, ChatGPT/Codex, Gemini and Hermes), so a result counts only after it is checked. It runs locally on my Mac.
-- Verification and failure-diagnosis jobs run end to end today: durable Temporal workflows, isolated git worktrees, and an independent check before anything is accepted. Handing it free-form tasks is still switched off.
-- Every task, approval, budget and result is recorded in a PostgreSQL ledger with row-level security, behind a Kong gateway with signed JWTs.
-- Anything that sends, posts or spends needs a recorded approval for that exact run.
-- A React + TypeScript console maps the whole operation: layers, orchestrator, agents, integrations and memory.
-- About 6,200 lines of control-plane Python, 460 lines of SQL, 9,900 lines of console TypeScript and 60+ automated tests, all run in CI.
+### Shorts Factory
 
-**Shorts Factory**: commit a script and GitHub Actions turns it into a finished vertical video, with a local AI voice (Kokoro), word-timed captions (Whisper) and ffmpeg assembly. No paid APIs; finished videos land in Releases.
+Write a script, get a finished vertical video. A local AI voice (Kokoro) reads it, Whisper times the captions to each word, and ffmpeg puts it together. It all runs in GitHub Actions with no paid APIs.
 
-**[n8n workflow check](https://github.com/lahtiharvey7/n8n-workflow-check)** (open source): finds n8n workflow files that look fine but can't work, and catches commits that quietly break them. Runs as a command, a GitHub Action or a pre-commit hook. Replaying one damaging commit from a 57,000-star workflow collection flags 2,045 of the 2,057 files it changed.
+### [n8n workflow check](https://github.com/lahtiharvey7/n8n-workflow-check) · open source
 
-**[GitHub Radar](https://github.com/lahtiharvey7/github-radar)** (open source): a weekly automated scan of GitHub (rising repos, releases of tools I depend on, new free developer offers and dollar-paid bounties) that files itself as an issue digest. Runs every Monday on its own.
+Finds automations that look fine but can't actually run, and catches changes that quietly break them. I tested it on a damaging commit from a 57,000-star workflow collection, and it flagged 2,045 of the 2,057 files that commit changed.
 
-### How I work
+Use it as a command, a GitHub Action or a pre-commit hook.
 
-- **Verified before claimed.** If I say something works, there is a test, a run log or a stored result behind it.
-- **Humans approve consequences.** Automation handles the busywork; people sign off on anything customer-facing or costly.
-- **Fail closed.** Missing credentials or config stops the system rather than guessing.
+### [GitHub Radar](https://github.com/lahtiharvey7/github-radar) · open source
 
-### Stack
+Scans GitHub every Monday for rising repos, new releases of tools I use, free developer offers and paid bounties, then files what it finds as a digest.
 
-Python · TypeScript · React · FastAPI · PostgreSQL · Supabase · Temporal · Kong · Docker · n8n · Vercel · GitHub Actions · OpenTelemetry · MCP · Claude, OpenAI, Gemini and Hermes agents
+### NightWatch · [live demo](https://nightwatch-live.vercel.app)
 
-### Contact
+A working prototype that catches after-hours emergency requests for heating and cooling companies. It sorts each one by urgency, alerts whoever is on call, and moves to a backup if nobody responds. Submit a test request and watch it move.
 
-lahti.harvey7@gmail.com · open to interesting problems and collaborations.
+Built with Supabase and Vercel.
+
+---
+
+The Hub, Shorts Factory and NightWatch code is private for now.
