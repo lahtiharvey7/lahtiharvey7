@@ -6,7 +6,7 @@ Based in Minneapolis. My background is research, outreach and business developme
 
 ### Featured work
 
-The code for these is private for now. The NightWatch demo is open to everyone; email me for a walkthrough of the rest.
+GitHub Radar is open source and the NightWatch demo is open to everyone. The other code is private for now; email me for a walkthrough.
 
 **NightWatch** · **[live demo](https://nightwatch-live.vercel.app)**: a pre-revenue prototype of after-hours request capture for HVAC contractors, so the 9:40pm "furnace is out" lead doesn't go to the next company on the list.
 - A public intake form triages each request (gas or CO → P1, 5 minutes; no heat → P2, 10 minutes), merges duplicates, and pushes an alert to the on-call phone.
@@ -23,7 +23,7 @@ The code for these is private for now. The NightWatch demo is open to everyone; 
 
 **Shorts Factory**: commit a script and GitHub Actions turns it into a finished vertical video, with a local AI voice (Kokoro), word-timed captions (Whisper) and ffmpeg assembly. No paid APIs; finished videos land in Releases.
 
-**GitHub Radar**: a weekly automated scan of GitHub (rising repos, releases of tools I depend on, new free developer offers and dollar-paid bounties) that files itself as an issue digest. Runs every Monday on its own.
+**[GitHub Radar](https://github.com/lahtiharvey7/github-radar)** (open source): a weekly automated scan of GitHub (rising repos, releases of tools I depend on, new free developer offers and dollar-paid bounties) that files itself as an issue digest. Runs every Monday on its own.
 
 ### How I work
 
