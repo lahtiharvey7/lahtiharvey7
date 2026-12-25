@@ -6,7 +6,7 @@ Based in Minneapolis. My background is research, outreach and business developme
 
 ### Featured work
 
-GitHub Radar is open source and the NightWatch demo is open to everyone. The other code is private for now; email me for a walkthrough.
+The n8n checker and GitHub Radar are open source, and the NightWatch demo is open to everyone. The other code is private for now; email me for a walkthrough.
 
 **NightWatch** · **[live demo](https://nightwatch-live.vercel.app)**: a pre-revenue prototype of after-hours request capture for HVAC contractors, so the 9:40pm "furnace is out" lead doesn't go to the next company on the list.
 - A public intake form triages each request (gas or CO → P1, 5 minutes; no heat → P2, 10 minutes), merges duplicates, and pushes an alert to the on-call phone.
@@ -22,6 +22,8 @@ GitHub Radar is open source and the NightWatch demo is open to everyone. The oth
 - About 6,200 lines of control-plane Python, 460 lines of SQL, 9,900 lines of console TypeScript and 60+ automated tests, all run in CI.
 
 **Shorts Factory**: commit a script and GitHub Actions turns it into a finished vertical video, with a local AI voice (Kokoro), word-timed captions (Whisper) and ffmpeg assembly. No paid APIs; finished videos land in Releases.
+
+**[n8n workflow check](https://github.com/lahtiharvey7/n8n-workflow-check)** (open source): finds n8n workflow files that look fine but can't work, and catches commits that quietly break them. Runs as a command, a GitHub Action or a pre-commit hook. Replaying one damaging commit from a 57,000-star workflow collection flags 2,045 of the 2,057 files it changed.
 
 **[GitHub Radar](https://github.com/lahtiharvey7/github-radar)** (open source): a weekly automated scan of GitHub (rising repos, releases of tools I depend on, new free developer offers and dollar-paid bounties) that files itself as an issue digest. Runs every Monday on its own.
 
