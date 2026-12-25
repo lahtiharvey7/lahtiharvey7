@@ -1,14 +1,14 @@
 ## Harvey Lahti
 
-**I build AI agent systems and automations that small businesses can actually trust: every task tracked, every result checked, and a person approving anything that sends, posts or spends.**
+**I build AI agents, automations and open-source tools people can actually trust: every task tracked, every result checked, and a person approving anything that sends, posts or spends.**
 
-Based in Minneapolis. My background is research, outreach and business development (Halvar AI, Shared Capital Cooperative, MS Consulting), so I build for the business outcome first and the tech second.
+I start from the outcome someone needs, then pick the tech.
 
 ### Featured work
 
 The n8n checker and GitHub Radar are open source, and the NightWatch demo is open to everyone. The other code is private for now; email me for a walkthrough.
 
-**NightWatch** · **[live demo](https://nightwatch-live.vercel.app)**: a pre-revenue prototype of after-hours request capture for HVAC contractors, so the 9:40pm "furnace is out" lead doesn't go to the next company on the list.
+**NightWatch** · **[live demo](https://nightwatch-live.vercel.app)**: a working prototype of after-hours request capture for HVAC contractors, so the 9:40pm "furnace is out" lead doesn't go to the next company on the list.
 - A public intake form triages each request (gas or CO → P1, 5 minutes; no heat → P2, 10 minutes), merges duplicates, and pushes an alert to the on-call phone.
 - A Postgres job runs every minute and escalates anything unclaimed to a backup with a second alert. It runs with nobody watching.
 - Every step is a timestamped event, so response time, claims inside the window and booked revenue are measured on a live board.
@@ -39,4 +39,4 @@ Python · TypeScript · React · FastAPI · PostgreSQL · Supabase · Temporal �
 
 ### Contact
 
-lahti.harvey7@gmail.com · open to automation, AI operations and growth work, remote or in Minneapolis.
+lahti.harvey7@gmail.com · open to interesting problems and collaborations.
